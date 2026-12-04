@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f5eaff">
+<title>A Little World of Us ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Sacramento&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#51415f;--muted:#85768f;--pink:#f8dce9;--lav:#e8dcff;--purple:#9c7ac4;--cream:#fffafd;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:"DM Sans",sans-serif;background:linear-gradient(145deg,#fff8fc 0%,#f5edff 48%,#fff5f8 100%);overflow-x:hidden}
+button{font:inherit}.section{padding:82px 20px;max-width:1050px;margin:auto}.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:.72rem;color:#a181bd;font-weight:700}.title{font:italic 600 clamp(2.1rem,6vw,3.6rem) "Playfair Display",serif;margin:10px 0 12px}.intro{color:var(--muted);line-height:1.8;max-width:600px;margin:0 auto}.center{text-align:center}
+.hero{min-height:100svh;display:grid;place-items:center;padding:35px 18px;position:relative;overflow:hidden;text-align:center}.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(2px);pointer-events:none}.hero:before{width:290px;height:290px;background:#f6d9eb;opacity:.55;top:-100px;left:-110px}.hero:after{width:340px;height:340px;background:#ded0ff;opacity:.55;bottom:-160px;right:-130px}
+.hero-inner{position:relative;z-index:1;max-width:650px}.tiny{font-size:.85rem;color:#9a83a9;letter-spacing:.12em}.hero h1{font:600 clamp(2.7rem,9vw,5.2rem) "Playfair Display",serif;line-height:1.08;margin:18px 0 12px}.hero h1 span{font-family:"Sacramento",cursive;color:#a47bc6;font-weight:400}.hero p{color:#897a91;line-height:1.7}.envelope-wrap{margin:30px auto 24px;width:180px;height:130px;position:relative;cursor:pointer;filter:drop-shadow(0 15px 18px #b89bca55);animation:bob 3s ease-in-out infinite}.envelope{position:absolute;inset:24px 0 0;background:#d9c5f1;border-radius:9px;overflow:hidden}.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(140deg,transparent 49%,#c4a9e2 50%) left/50% 100% no-repeat,linear-gradient(220deg,transparent 49%,#cbb4e8 50%) right/50% 100% no-repeat}.flap{position:absolute;top:24px;left:0;width:0;height:0;border-left:90px solid transparent;border-right:90px solid transparent;border-top:66px solid #b99bdc;transform-origin:top;transition:transform .7s;z-index:3}.seal{position:absolute;z-index:4;left:50%;top:70px;transform:translateX(-50%);font-size:25px}.envelope.open .flap{transform:rotateX(180deg);z-index:0}.letter-peek{position:absolute;width:145px;height:85px;background:#fffafd;left:17px;top:0;border-radius:5px;transition:transform .7s}.envelope.open .letter-peek{transform:translateY(-65px)}
+.primary{border:0;border-radius:999px;padding:14px 25px;background:linear-gradient(100deg,#b99cdd,#e9b9d1);color:white;font-weight:700;box-shadow:0 9px 22px #b99cdd55;cursor:pointer;transition:.2s}.primary:active{transform:scale(.97)}.hint{font-size:.78rem;color:#a092a9;margin-top:13px}
+.float{position:absolute;opacity:.45;animation:drift 7s ease-in-out infinite;font-size:22px}.f1{left:12%;top:22%}.f2{right:13%;top:32%;animation-delay:1s}.f3{left:18%;bottom:17%;animation-delay:2s}.f4{right:18%;bottom:19%;animation-delay:3s}
+@keyframes bob{50%{transform:translateY(-9px)}}@keyframes drift{50%{transform:translateY(-18px) rotate(12deg)}}
+.hidden-content{display:none}.hidden-content.show{display:block;animation:fadeIn .8s ease}@keyframes fadeIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.divider{width:75px;height:2px;background:linear-gradient(90deg,#e8b9d2,#bda5df);margin:22px auto 0;border-radius:4px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:22px;margin-top:38px}.polaroid{background:white;padding:10px 10px 17px;border-radius:5px;box-shadow:0 10px 26px #87709b20;transform:rotate(var(--tilt));transition:transform .25s,box-shadow .25s}.polaroid:hover{transform:rotate(0) translateY(-7px);box-shadow:0 16px 30px #87709b30}.polaroid img{width:100%;height:210px;object-fit:cover;display:block;background:#f1e8f7;border-radius:2px}.caption{text-align:center;font:1.25rem "Sacramento",cursive;color:#8e70a7;padding-top:10px}
+.note-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:35px}.note{padding:25px;border:1px solid #fff;background:#ffffffa8;border-radius:18px;box-shadow:0 9px 25px #9275a318;line-height:1.8;color:#75667f}.note .heart{font-size:1.5rem}.note strong{display:block;font:italic 1.25rem "Playfair Display",serif;color:#8e70a7;margin:8px 0}
+.timeline{max-width:650px;margin:38px auto 0;position:relative}.timeline:before{content:"";position:absolute;left:15px;top:8px;bottom:8px;width:2px;background:#dfc9ef}.moment{position:relative;padding:0 0 26px 48px}.moment:before{content:"♡";position:absolute;left:3px;top:0;color:#b58bcf;background:#fff;border-radius:50%;width:26px;height:26px;display:grid;place-items:center}.moment h3{font:italic 1.2rem "Playfair Display",serif;margin:0 0 6px}.moment p{margin:0;color:var(--muted);line-height:1.7}
+.letter-card{max-width:680px;margin:36px auto 0;padding:clamp(24px,6vw,48px);background:#fffdfd;border:1px solid #fff;border-radius:8px;box-shadow:0 18px 50px #9476ad22;position:relative;line-height:2;color:#75667f}.letter-card:before{content:"";position:absolute;inset:9px;border:1px dashed #e5cfe9;border-radius:5px;pointer-events:none}.letter-card p{position:relative}.signature{font:2rem "Sacramento",cursive;color:#a47bc6;text-align:right;margin-top:20px}
+footer{text-align:center;padding:35px 15px 55px;color:#9a8ba2;font-size:.85rem}footer span{color:#c68db8}
+@media(min-width:700px){.gallery{grid-template-columns:repeat(5,1fr)}.polaroid img{height:190px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<section class="hero" id="home">
+ <span class="float f1">♡</span><span class="float f2">✧</span><span class="float f3">♡</span><span class="float f4">✿</span>
+ <div class="hero-inner">
+  <div class="tiny">A little something, made with love</div>
+  <h1>Heyyyy<br><span>Kuttyymaaaaaa!</span></h1>
+  <p>Someone has a little surprise for you.<br>Made just for you, with a whole lot of love. 💗</p>
+  <div class="envelope-wrap" id="envelope" role="button" tabindex="0" aria-label="Open your surprise">
+   <div class="envelope"><div class="letter-peek"></div></div><div class="flap"></div><div class="seal">♡</div>
+  </div>
+  <button class="primary" id="openBtn">Open your surprise 💌</button>
+  <div class="hint">tap the envelope or the button</div>
+ </div>
+</section>
+<main class="hidden-content" id="mainContent">
+ <section class="section center" id="memories">
+  <div class="eyebrow">little snapshots, big feelings</div><h2 class="title">Our little memories</h2>
+  <p class="intro">A few moments I wish I could keep in my pocket forever. Every picture holds a little piece of our story. ♡</p><div class="divider"></div>
+  <div class="gallery">
+   <div class="polaroid" style="--tilt:-2deg"><img src="assets/memory-1.jpg" alt="A shared memory"><div class="caption">A moment to keep ♡</div></div>
+   <div class="polaroid" style="--tilt:2deg"><img src="assets/memory-2.jpg" alt="A shared memory"><div class="caption">Us, being us ✿</div></div>
+   <div class="polaroid" style="--tilt:-1deg"><img src="assets/memory-3.jpg" alt="A shared memory"><div class="caption">One for the heart</div></div>
+   <div class="polaroid" style="--tilt:2deg"><img src="assets/memory-4.jpg" alt="A shared memory"><div class="caption">A favourite frame ♡</div></div>
+   <div class="polaroid" style="--tilt:-2deg"><img src="assets/memory-5.png" alt="A shared memory"><div class="caption">Forever a memory</div></div>
+  </div>
+ </section>
+ <section class="section center">
+  <div class="eyebrow">from my heart to yours</div><h2 class="title">Things I never said</h2>
+  <p class="intro">Some feelings are easier to keep in little notes. So here's a few, just for you.</p><div class="divider"></div>
+  <div class="note-grid">
+   <article class="note"><div class="heart">💗</div><strong>Thank you for being you</strong>Thank you for being one of the people who makes ordinary days feel a little more special.</article>
+   <article class="note"><div class="heart">🌷</div><strong>All the little things</strong>It's the laughs, the random talks, the silly moments and all the tiny things that mean the most.</article>
+   <article class="note"><div class="heart">✨</div><strong>Always cheering for you</strong>I hope life brings you beautiful things. I'll always be wishing the very best for you.</article>
+  </div>
+ </section>
+ <section class="section">
+  <div class="center"><div class="eyebrow">our story, in little pieces</div><h2 class="title">Our little moments</h2><p class="intro">Not every memory needs a date. Some moments simply deserve a place in the heart.</p><div class="divider"></div></div>
+  <div class="timeline">
+   <div class="moment"><h3>The laughs that stay</h3><p>Those moments when we laughed so much that the moment became a memory all by itself.</p></div>
+   <div class="moment"><h3>The random conversations</h3><p>From the most random topics to the things that matter — every conversation has its own warmth.</p></div>
+   <div class="moment"><h3>The little adventures</h3><p>Every photo, every outing and every unexpected moment adds another page to our story.</p></div>
+   <div class="moment"><h3>More memories to come</h3><p>This isn't the end of our scrapbook. There's still so much life left to fill it with. ♡</p></div>
+  </div>
+ </section>
+ <section class="section center">
+  <div class="eyebrow">one last thing</div><h2 class="title">A little letter for you</h2><p class="intro">Take your time. This one comes straight from my heart.</p><div class="divider"></div>
+  <div class="letter-card" id="finalLetter">
+   <p>Dear Kuttyymaaaaaa,</p>
+   <p>I may not say it every day, but I'm genuinely grateful to have you in my life. Thank you for the memories, the smiles, the silly moments and for being someone I can call my best friend.</p>
+   <p>I hope you never forget how special you are. Wherever life takes us, I hope we keep collecting little moments, laughing at silly things and cheering each other on.</p>
+   <p>No matter where life takes us, you'll always have a special place in my heart. Forever us! ♡</p>
+   <div class="signature">With love, Pugazhenthi 💗</div>
+  </div>
+ </section>
+ <footer>made with <span>♡</span> and lots of love · just for Kuttyymaaaaaa</footer>
+</main>
+<script>
+const btn=document.getElementById('openBtn'),env=document.getElementById('envelope'),main=document.getElementById('mainContent');
+function openSurprise(){env.classList.add('open');btn.textContent='A little world of us ♡';setTimeout(()=>{main.classList.add('show');main.style.display='block';main.scrollIntoView({behavior:'smooth'});},650)}
+btn.addEventListener('click',openSurprise);env.addEventListener('click',openSurprise);env.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openSurprise()}});
+</script>
+</body>
+</html>
